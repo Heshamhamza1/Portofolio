@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hesham Hamza Portfolio</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <style>
+        /* Smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+        /* General styles */
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #1a1a1a;
+            color: #e0e0e0;
+        }
+        /* Navbar */
+        .navbar {
+            background-color: #121212 !important;
+            padding: 15px 0;
+        }
+        .navbar-brand {
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: #ffffff !important;
+        }
+        .nav-link {
+            color: #b0b0b0 !important;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+        .nav-link:hover {
+            color: #40c4ff !important;
+        }
+        /* Header section */
+        .header {
+            background-color: #121212;
+            color: #ffffff;
+            padding: 70px 20px;
+            text-align: center;
+        }
+        .header .profile-container {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            justify-content: center;
+        }
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        .header .role {
+            font-size: 1.2rem;
+            opacity: 0.8;
+            font-weight: bold;
+            font-size: x-large;
+        }
+        .profile-img {
+            width: 200px;          
+            height: 200px;         
+            border-radius: 50%;    
+            overflow: hidden;      
+            border: 2px solid #00bfff; 
+            background-color: #111; 
+            background-size: cover;   
+            background-position: center; 
+}
+
+
+        .contact-buttons .btn {
+            background-color: #40c4ff;
+            color: #ffffff;
+            border: none;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 10px;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+        .contact-buttons .btn:hover {
+            background-color: #0288d1;
+            transform: scale(1.1);
+        }
+        /* Section styles */
+        section {
+            padding-top: 80px;
+            margin-bottom: 40px;
+        }
+        h2 {
+            font-size: 1.8rem;
+            color: #ffffff;
+            border-bottom: 2px solid #40c4ff;
+            padding-bottom: 30px;
+            margin-bottom: 30px;
+        }
+        /* Skills grid */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+        .skill-item {
+            background-color: #252525;
+            border: 1px solid #333;
+            border-radius: 5px;
+            padding: 15px;
+            text-align: left;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .skill-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+        }
+        .skill-icon {
+            color: #40c4ff;
+            margin-right: 8px;
+        }
+        /* Experience cards */
+        .experience-card {
+            background-color: #252525;
+            border: 1px solid #333;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+            transition: box-shadow 0.3s ease;
+        }
+        .experience-card:hover {
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+        }
+        .experience-card h3 {
+            font-size: 1.4rem;
+            color: #ffffff;
+            margin-bottom: 10px;
+        }
+        .experience-card p {
+            font-size: 0.9rem;
+            color: #b0b0b0;
+        }
+        .summerize {
+            font-size: large;
+            color: #e0e0e0;
+            margin-bottom: 15px;
+            line-height: 2;
+            font-weight: bold;
+
+        }
+        .list-group-item {
+            background-color: transparent;
+            border: none;
+            padding: 5px 0;
+            font-size: 0.95rem;
+            color: #e0e0e0;
+        }
+        .list-group-item:hover {
+            background-color: #333;
+        }
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .skills-grid {
+                grid-template-columns: auto-fill, minmax(150px, 1fr);
+            }
+            .header h1 {
+                font-size: 2rem;
+            }
+            .header .role {
+                font-size: 1rem;
+                font-family: 'Courier New', Courier, monospace;
+            }
+            .header .profile-container {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+       
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="#summary">Summary |</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#skills">Skills |</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#experience">Experience |</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#education">Education |</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#certifications">Courses & Certifications |</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#involvement">Involvement |</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#languages">Languages</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <div class="header">
+        <div class="container">
+            <div class="profile-container">
+                <img src="./1747075679389.jpg" alt="Profile Picture" class="profile-img">
+                <div>
+                    <h1>Hesham Abdelhamid Hamza</h1>
+                    <p class="role">Senior Software Tester</p>
+                    <div class="contact-buttons">
+                        <a href="mailto:heshamhamza1997@gmail.com" class="btn" title="Email"><i class="fas fa-envelope"></i></a>
+                        <a href="tel:01030716230" class="btn" title="Call"><i class="fas fa-phone"></i></a>
+                        <a href="https://www.linkedin.com/in/hesham-hamza-02b32b193/" class="btn" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/HeshamHamza1" class="btn" title="GitHub"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <section id="summary">
+            <h2>Summary</h2>
+            <p class="summerize" >Detail-oriented and analytical Quality Assurance (QA) and Quality Control (QC) Tester with 4 years of experience ensuring software quality through rigorous testing methodologies. Skilled in manual and automated testing, defect tracking, and test case development to enhance software reliability and performance. Proficient in working within Agile/Scrum environments, collaborating with developers, product managers, and stakeholders to deliver high-quality applications.</p>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-item"><i class="fas fa-check-circle skill-icon"></i>Agile</div>
+                <div class="skill-item"><i class="fas fa-check-circle skill-icon"></i>Selenium</div>
+                <div class="skill-item"><i class="fas fa-check-circle skill-icon"></i>Cucumber</div>
+                <div class="skill-item"><i class="fas fa-check-circle skill-icon"></i>Cypress</div>
+                <div class="skill-item"><i class="fas fa-check-circle skill-icon"></i>Websocket Testing</div>
+                <div class="skill-item"><i class="fas fa-check-circle skill-icon"></i>Cross Web Testing</div>
+                <div class="skill-item"><i class="fas fa-check-circle skill-icon"></i>TestNG</div>
+                <div class="skill-item"><i class="fas fa-check-circle skill-icon"></i>JIRA</div>
+                <div class="skill-item"><i class="fas fa-check-circle skill-icon"></i>Continuous Improvement</div>
+                <div class="skill-item"><i class="fas fa-check-circle skill-icon"></i>Strategic Thinking</div>
+                <div class="skill-item"><i class="fas fa-check-circle skill-icon"></i>Cross-functional Collaboration</div>
+                <div class="skill-item"><i class="fas fa-check-circle skill-icon"></i>API Testing (Postman)</div>
+                <div class="skill-item"><i class="fas fa-check-circle skill-icon"></i>Manual Testing</div>
+                <div class="skill-item"><i class="fas fa-check-circle skill-icon"></i>Java Programming</div>
+                <div class="skill-item"><i class="fas fa-check-circle skill-icon"></i>RESTful APIs</div>
+                <div class="skill-item"><i class="fas fa-check-circle skill-icon"></i>Rest Assured</div>
+                <div class="skill-item"><i class="fas fa-check-circle skill-icon"></i>MySQL</div>
+                <div class="skill-item"><i class="fas fa-check-circle skill-icon"></i>JMeter</div>
+                <div class="skill-item"><i class="fas fa-check-circle skill-icon"></i>Mobile Testing</div>
+            </div>
+        </section>
+
+        <section id="experience">
+            <h2>Experience</h2>
+            <div class="experience-card">
+                <h3>Senior Software Tester - Payment Gate Testing @ Dafa</h3>
+                <p>September 2024 – Present</p>
+                <ul class="list-group">
+                    <li class="list-group-item">Collaborated with product teams and stakeholders to align technical solutions with business goals.</li>
+                    <li class="list-group-item">Simplified API testing with an easy-to-use interface for sending requests, analyzing responses, and automating tests.</li>
+                    <li class="list-group-item">Conducted end-to-end testing of payment gateway integrations, ensuring seamless transactions across web and mobile platforms.</li>
+                    <li class="list-group-item">Performed integration testing with payment gateways and third-party services, including banks and financial institutions.</li>
+                    <li class="list-group-item">Ensured user funds are withdrawn after transaction authorization.</li>
+                </ul>
+            </div>
+            <div class="experience-card">
+                <h3>E-commerce System Testing @ Veseeta</h3>
+                <p>January 2023 – December 2023</p>
+                <ul class="list-group">
+                    <li class="list-group-item">Collaborated with product teams and stakeholders to align technical solutions with business goals.</li>
+                    <li class="list-group-item">Performed API testing using Postman.</li>
+                    <li class="list-group-item">Created and maintained test data for e-commerce applications.</li>
+                    <li class="list-group-item">Developed and maintained automated test scripts using Selenium Java and WebDriver.</li>
+                    <li class="list-group-item">Gathered requirements, analyzed, and reported test results to stakeholders, ensuring optimal system performance and reliability.</li>
+                </ul>
+            </div>
+            <div class="experience-card">
+                <h3>Manual and Performance Tester @ GST</h3>
+                <p>December 2021 – September 2022</p>
+                <ul class="list-group">
+                    <li class="list-group-item">Designed and executed manual test cases for functional and regression testing, tracking defects to ensure software quality.</li>
+                    <li class="list-group-item">Conducted manual testing for web and mobile applications.</li>
+                    <li class="list-group-item">Performed performance testing using JMeter to analyze system behavior.</li>
+                    <li class="list-group-item">Designed and implemented RESTful APIs for data synchronization, improving application performance.</li>
+                    <li class="list-group-item">Collaborated with developers and business teams in Agile sprints, validating API responses using Postman.</li>
+                </ul>
+            </div>
+           
+            <div class="experience-card">
+                <h3>Manual Tester @ Odoo ERP System</h3>
+                 <p>December 2019 – December 2020</p>
+                <ul class="list-group">
+                    <li class="list-group-item">Collaborated with cross-functional teams to gather requirements and ensure technical solutions met business objectives.</li>
+                    <li class="list-group-item">Validated API responses using Postman and conducted manual testing for web and mobile applications.</li>
+                    <li class="list-group-item">Designed and implemented RESTful APIs for data synchronization, performed performance testing with JMeter.</li>
+                </ul>
+            </div>
+             <div class="experience-card">
+                <h3>IT Manager @ Easy School</h3>
+                 <p>July 2019 – October 2019</p>
+                <ul class="list-group">
+                    <li class="list-group-item">Led network administration, cybersecurity, and cloud solutions (AWS/Azure), aligning IT strategies with business goals.</li>
+                    <li class="list-group-item">Ensured software quality through functional, regression, and UAT testing using Jira and HP ALM, including SQL queries for database validation.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <div class="experience-card">
+                <p class="summerize"><i class="fas fa-graduation-cap skill-icon"></i>Bachelor of Computer Science, October 6 University - 2019</p>
+            </div>
+        </section>
+
+        <section id="certifications">
+            <h2>Courses & Certifications</h2>
+            <ul class="list-group">
+                <li class="list-group-item"><i class="fas fa-certificate skill-icon"></i>2024 Automated Software Testing with Selenium and Java – [Udemy]</li>
+                <li class="list-group-item"><i class="fas fa-certificate skill-icon"></i>2024 Selenium WebDriver with Java & Cucumber BDD – [Udemy]</li>
+                <li class="list-group-item"><i class="fas fa-certificate skill-icon"></i>2023 Performance Testing with JMeter – [Udemy]</li>
+                <li class="list-group-item"><i class="fas fa-certificate skill-icon"></i>2023 API Testing using Postman – [Udemy]</li>
+                <li class="list-group-item"><i class="fas fa-certificate skill-icon"></i>2023 CI/CD Automation for Software Testing – [Udemy]</li>
+                <li class="list-group-item"><i class="fas fa-certificate skill-icon"></i>2023 ISTQB Foundation Level Training (CTFL) – [Nezam]</li>
+            </ul>
+        </section>
+
+        <section id="involvement">
+            <h2>Involvement</h2>
+            <ul class="list-group">
+                <li class="list-group-item"><i class="fas fa-users skill-icon"></i>CXP Team Leader, Enactus, October 6 University</li>
+                <li class="list-group-item"><i class="fas fa-users skill-icon"></i>Member of Incoming Global Entrepreneur (IGE), Enactus, October 6 University</li>
+            </ul>
+        </section>
+
+        <section id="languages">
+            <h2>Languages</h2>
+            <ul class="list-group">
+                <li class="list-group-item"><i class="fas fa-language skill-icon"></i>Native Arabic</li>
+                <li class="list-group-item"><i class="fas fa-language skill-icon"></i>Business Proficient English</li>
+            </ul>
+        </section>
+    </div>
+
+    <!-- Bootstrap JS and dependencies -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.3/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>
